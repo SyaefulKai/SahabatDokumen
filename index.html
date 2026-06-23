@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahabat Dokumen</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f7f5ed;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            padding:40px 20px;
+        }
+
+        .poster{
+            max-width:1200px;
+            width:100%;
+            background:white;
+            border-radius:30px;
+            overflow:hidden;
+            box-shadow:0 20px 60px rgba(0,0,0,.08);
+        }
+
+        .hero{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:40px;
+            padding:60px;
+            align-items:center;
+        }
+
+        .logo{
+            color:#08134d;
+            font-size:2rem;
+            font-weight:800;
+            line-height:1;
+            margin-bottom:30px;
+        }
+
+        .logo span{
+            display:block;
+            font-size:1.2rem;
+            font-weight:600;
+        }
+
+        .badge{
+            display:inline-block;
+            background:#d4a843;
+            color:#fff;
+            padding:10px 20px;
+            border-radius:50px;
+            font-weight:600;
+            margin-bottom:20px;
+        }
+
+        h1{
+            color:#08134d;
+            font-size:5rem;
+            line-height:1;
+            margin-bottom:20px;
+            font-weight:800;
+        }
+
+        .subtitle{
+            font-size:1.3rem;
+            color:#555;
+            margin-bottom:30px;
+        }
+
+        .features{
+            display:flex;
+            gap:15px;
+            flex-wrap:wrap;
+        }
+
+        .feature{
+            background:#08134d;
+            color:white;
+            padding:10px 18px;
+            border-radius:50px;
+            font-size:.9rem;
+        }
+
+        .printer{
+            text-align:center;
+        }
+
+        .printer img{
+            width:100%;
+            max-width:500px;
+        }
+
+        .pricing{
+            padding:0 60px 60px;
+        }
+
+        .section-title{
+            text-align:center;
+            font-size:2.5rem;
+            color:#08134d;
+            margin-bottom:40px;
+            font-weight:700;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:25px;
+        }
+
+        .card{
+            background:#fff;
+            border:2px solid #eee;
+            border-radius:25px;
+            padding:30px;
+            text-align:center;
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card h3{
+            color:#08134d;
+            margin-bottom:10px;
+            font-size:1.6rem;
+        }
+
+        .price{
+            color:#d4a843;
+            font-size:3rem;
+            font-weight:800;
+            margin:10px 0;
+        }
+
+        .unit{
+            color:#555;
+        }
+
+        .footer{
+            background:#08134d;
+            color:white;
+            padding:40px 60px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        .contact h4{
+            font-size:1.8rem;
+            margin-bottom:10px;
+        }
+
+        .contact p{
+            opacity:.9;
+        }
+
+        .cta{
+            background:#d4a843;
+            color:white;
+            padding:15px 30px;
+            border-radius:50px;
+            font-weight:600;
+            text-decoration:none;
+        }
+
+        @media(max-width:900px){
+
+            .hero{
+                grid-template-columns:1fr;
+                text-align:center;
+                padding:40px 30px;
+            }
+
+            h1{
+                font-size:3.5rem;
+            }
+
+            .features{
+                justify-content:center;
+            }
+
+            .pricing{
+                padding:30px;
+            }
+
+            .cards{
+                grid-template-columns:1fr;
+            }
+
+            .footer{
+                text-align:center;
+                justify-content:center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="poster">
+
+    <section class="hero">
+
+        <div>
+            <div class="logo">
+                <span>Sahabat</span>
+                Dokumen
+            </div>
+
+            <div class="badge">
+                Print • Fotokopi • Jilid
+            </div>
+
+            <h1>
+                CETAK<br>
+                HEMAT!
+            </h1>
+
+            <p class="subtitle">
+                Solusi cetak cepat untuk tugas, skripsi, laporan,
+                proposal, dokumen kantor dan lainnya.
+            </p>
+
+            <div class="features">
+                <div class="feature">⚡ Cepat</div>
+                <div class="feature">✅ Berkualitas</div>
+                <div class="feature">💰 Terjangkau</div>
+            </div>
+        </div>
+
+        <div class="printer">
+            <img src="printer.png" alt="Printer">
+        </div>
+
+    </section>
+
+    <section class="pricing">
+
+        <h2 class="section-title">
+            Harga Layanan
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Print Hitam Putih</h3>
+                <div class="price">Rp500</div>
+                <div class="unit">per lembar</div>
+            </div>
+
+            <div class="card">
+                <h3>Print Warna</h3>
+                <div class="price">Rp1.000</div>
+                <div class="unit">per lembar</div>
+            </div>
+
+            <div class="card">
+                <h3>Jasa Jilid</h3>
+                <div class="price">Rp3.000</div>
+                <div class="unit">per buku</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="contact">
+            <h4>Sahabat Dokumen</h4>
+            <p>Print Cepat • Harga Hemat • Hasil Berkualitas</p>
+            <p>📱 0877-7247-0069</p>
+        </div>
+
+        <a href="https://wa.me/6287772470069" class="cta">
+            Hubungi Sekarang
+        </a>
+
+    </footer>
+
+</div>
+
+<script>
+    console.log("Sahabat Dokumen Ready!");
+</script>
+
+</body>
+</html>
